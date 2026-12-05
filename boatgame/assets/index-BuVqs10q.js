@@ -92,6 +92,7 @@ var ri=Object.defineProperty;var li=(i,t,e)=>t in i?ri(i,t,{enumerable:!0,config
           <div class="logo-sparkles">✦</div>
         </div>
         <p class="tagline">Котик закончил смену и теперь отправляется домой.</p>
+        <a class="menu-home" href="https://kuromursk.dpdns.org/">← На главную</a>
       </div>
       <div class="menu-cat-space" aria-hidden="true"></div>
       <div class="creator card menu-card">
